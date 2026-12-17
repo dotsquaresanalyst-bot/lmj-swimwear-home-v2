@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>LMJ Swimwear home page, version 2</title>
+<meta name="claude:search" content="Second home page design for LMJ Swimwear UK, a gift-boxed one-piece swimwear label opening in 2027. Bold uppercase sports-store layout on white with navy, red and aqua: centre-focus product carousel, shoppable hotspots, a curved 3D card carousel of the gift box, a find-your-fit arc, a colour picker gallery and a launch sign-up.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="LMJ Swimwear UK: six one-piece swimsuits, each sent in a navy gift box with ribbon and a handwritten note. Opening spring 2027.">
+<meta property="og:title" content="LMJ Swimwear UK: gift-boxed one-piece swimsuits">
+<meta property="og:description" content="Six one-piece swimsuits, each wrapped by hand in an LMJ gift box. Opening spring 2027.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"LMJ Swimwear UK","description":"UK swimwear label selling gift-boxed one-piece swimsuits.","areaServed":"GB"}</script>
+<style>
+:root{
+  --navy:#031F3C;--navy-2:#0C2E52;--aqua:#06ACC4;--aqua-d:#03788A;--red:#D91E26;--red-d:#C0161D;
+  --ink:#031F3C;--muted:#55657A;--line:rgba(3,31,60,.12);--soft:#F3F6F8;
+  --r:12px;--rb:8px;--pw:1320px;--ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:80px}
+body{background:#fff;color:var(--ink);font:400 16px/1.55 'Archivo',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+::selection{background:var(--aqua);color:#fff}
+.pw{max-width:var(--pw);margin:0 auto;padding:0 40px}
+.h-xl{font-weight:800;font-size:clamp(34px,3.9vw,56px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
+.sub{font-size:18px;color:var(--muted);line-height:1.4}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;background:var(--navy);color:#fff;border-radius:var(--rb);padding:0 28px;font-weight:600;font-size:15px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--red)}
+.btn:active{transform:scale(.98)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{background:var(--red);color:#fff}
+.btn-line{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.glass{backdrop-filter:blur(6px);background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;color:#fff}
+.glass svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.brackets{position:relative}
+.brackets::before,.brackets::after{content:"";position:absolute;width:20px;height:20px;border:2px solid var(--red);top:32px}
+.brackets::before{left:40px;border-right:0;border-bottom:0}
+.brackets::after{right:40px;border-left:0;border-bottom:0}
+.arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:#fff;transition:.2s}
+.arrow:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.arrow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.tab{border:1.5px solid var(--line);border-radius:6px;min-height:44px;padding:0 16px;font-size:15px;font-weight:600;transition:.2s}
+.tab:hover{border-color:var(--navy)}
+.tab.active{background:var(--red);border-color:var(--red);color:#fff}
+
+/* announcement + header */
+.ann{background:var(--navy);color:#fff;font-size:13px;font-weight:500;text-align:center;padding:10px 16px;letter-spacing:.02em}
+.ann b{color:#7FDCEB;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+header .pw{max-width:none;display:grid;grid-template-columns:1fr auto 1fr;gap:32px;align-items:center;height:76px}
+.nav{display:flex;gap:30px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.nav a{position:relative;padding:8px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:0;background:var(--red);transition:width .25s}
+.nav a:hover::after{width:100%}
+.logo img{height:56px;width:auto}
+.icons{display:flex;justify-content:flex-end;gap:4px;align-items:center}
+.icons button,.icons a{width:44px;height:44px;display:grid;place-items:center;position:relative;border-radius:50%}
+.icons button:hover,.icons a:hover{background:var(--soft)}
+.icons svg{width:21px;height:21px;stroke:var(--navy);fill:none;stroke-width:1.7}
+.cart span{position:absolute;top:4px;right:3px;background:var(--red);color:#fff;font-size:10px;font-weight:700;border-radius:10px;min-width:17px;height:17px;display:grid;place-items:center;padding:0 4px}
+.cart span.bump{animation:bump .45s var(--ease)}
+@keyframes bump{40%{transform:scale(1.5)}}
+.search-pop{position:absolute;top:76px;right:40px;width:360px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:none;box-shadow:0 24px 50px -24px rgba(3,31,60,.35)}
+.search-pop.open{display:block}
+.search-pop label{font-size:13px;font-weight:600}
+.search-pop input{width:100%;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font:inherit;margin-top:6px}
+.search-pop p{margin:16px 0 10px;font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;border:1px solid var(--line);border-radius:30px;padding:8px 14px}
+.chip:hover{border-color:var(--navy)}
+.menu-b{display:none}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:1.15fr 1fr;height:calc(100svh - 114px);min-height:600px;max-height:880px;overflow:hidden}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 14s ease-out both}
+.hero .ph:first-child img{object-position:50% 30%}
+.hero .ph:last-child img{object-position:50% 40%;animation-delay:.2s}
+@keyframes kb{from{transform:scale(1.12)}}
+.shade{position:absolute;inset:0;pointer-events:none}
+.hero .copy{position:absolute;left:5%;top:50%;transform:translateY(-50%);z-index:3;color:#fff;max-width:620px}
+.hero .kicker{display:inline-block;background:var(--red);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:4px;animation:up .8s .1s var(--ease) both}
+.hero h1{font-weight:900;font-size:clamp(44px,6vw,100px);white-space:nowrap;line-height:.86;letter-spacing:-.045em;text-transform:uppercase;margin:22px 0 20px}
+.hero h1 span{display:block;animation:up .9s var(--ease) both}
+.hero h1 span:nth-child(2){animation-delay:.12s;color:#7FDCEB}
+.hero h1 span:nth-child(3){animation-delay:.24s}
+.hero p{font-size:19px;line-height:1.4;max-width:440px;margin-bottom:30px;animation:up .9s .4s var(--ease) both}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;animation:up .9s .5s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.hero .tagline{position:absolute;right:24px;bottom:24px;z-index:3;display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 16px 8px 8px;font-size:14px;font-weight:600}
+.hero .tagline img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+
+/* find your swim */
+.find{padding:90px 0}
+.find .pw{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.figs{display:flex;align-items:flex-end;justify-content:center;gap:12px;height:560px}
+.fig{overflow:hidden;width:32%;border-radius:140px 140px 12px 12px;position:relative;background:var(--soft)}
+.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.fig:hover img{transform:scale(1.05)}
+.fig:nth-child(1){height:84%}.fig:nth-child(2){height:100%}.fig:nth-child(3){height:90%}
+.find .h-xl{margin-bottom:16px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.cat{height:280px;border-radius:var(--r);overflow:hidden;position:relative;display:flex;align-items:flex-end;padding:16px;transition:transform .3s var(--ease);color:#fff;text-align:left}
+.cat:hover{transform:translateY(-6px)}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cat::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(3,31,60,.85));z-index:1}
+.cat-txt{position:relative;z-index:2;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.cat-txt p{font-size:13px;font-weight:600;opacity:.85}
+.cat-txt h3{font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+
+/* hotspots */
+.story{height:620px;position:relative;overflow:hidden}
+.story>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.story .copy{position:absolute;left:6%;top:50%;transform:translateY(-50%);z-index:2;max-width:440px;background:#fff;padding:36px;border-radius:var(--r)}
+.story .copy .sub{margin-top:14px}
+.hotspot{position:absolute;z-index:3;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;animation:pulse 2.2s infinite}
+.hotspot svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.4;fill:none;transition:transform .3s}
+.hotspot[aria-expanded=true]{background:var(--red);color:#fff;animation:none}
+.hotspot[aria-expanded=true] svg{transform:rotate(45deg)}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(255,255,255,0)}0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}}
+.hs-panel{position:absolute;z-index:4;width:300px;padding:20px;border-radius:14px;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s var(--ease);box-shadow:0 24px 50px -24px rgba(3,31,60,.5)}
+.hs-panel.open{opacity:1;pointer-events:auto;transform:none}
+.hs-panel h3{font-family:'Playfair Display',serif;font-weight:600;font-size:26px;line-height:1.15;margin-bottom:6px}
+.hs-panel p{font-size:15px;color:var(--muted);margin-bottom:12px}
+.hs-panel .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.hs-panel .tags span{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:20px;padding:4px 10px}
+.hs-panel .btn{width:100%;min-height:44px}
+.hs-panel .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center}
+.hs-panel .x:hover{background:var(--soft)}
+.hs-panel .x svg{width:16px;height:16px;stroke:currentColor;stroke-width:2}
+
+/* centre-focus carousel */
+.featured{padding:100px 0;background:var(--soft)}
+.featured .pw{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center}
+.tabs2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:36px;max-width:300px}
+.carousel{position:relative;height:600px;overflow:hidden}
+.pcard{position:absolute;left:50%;top:50%;width:290px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;transition:transform .6s var(--ease),opacity .6s,filter .6s;cursor:pointer}
+.pcard h3{font-size:16px;font-weight:800;text-align:center;margin-bottom:8px;text-transform:uppercase;letter-spacing:-.01em}
+.feat{display:flex;gap:6px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+.feat span{font-size:12px;font-weight:600;background:var(--soft);border-radius:4px;padding:5px 8px}
+.pimg{height:300px;border-radius:8px;overflow:hidden;background:var(--soft)}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.pfoot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:0 0 0 14px;font-size:15px;font-weight:700}
+.pfoot button{min-height:44px;padding:0 16px;border-left:1px solid var(--line);font-weight:700;color:var(--red)}
+.pfoot button:hover{background:var(--red);color:#fff;border-radius:0 7px 7px 0}
+.carousel .arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:20}
+.carousel .arrow.l{left:0}.carousel .arrow.r{right:0}
+.dots{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:2px;z-index:20}
+.dots button{width:24px;height:24px;display:grid;place-items:center}
+.dots button i{width:7px;height:7px;border-radius:50%;background:#B9C3CE;transition:.3s}
+.dots button.on i{background:var(--navy);width:20px;border-radius:4px}
+
+/* 3D card carousel */
+.innov{padding:90px 0 70px;text-align:center;overflow:hidden}
+.innov .sub{font-size:20px;margin-top:10px}
+.stage{position:relative;height:560px;margin-top:40px;perspective:1400px}
+.vcard{position:absolute;left:50%;top:10px;width:300px;height:500px;margin-left:-150px;border-radius:var(--r);overflow:hidden;text-align:left;transition:transform .8s var(--ease),opacity .8s;transform-style:preserve-3d;color:#fff;background:var(--navy)}
+.vcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.05);transition:transform 6s linear}
+.vcard.on img{transform:scale(1.15)}
+.vcard::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(3,31,60,.9))}
+.vcard .in{position:absolute;inset:auto 20px 20px;z-index:2}
+.vcard .num{position:absolute;top:18px;left:20px;z-index:2;font-weight:800;font-size:14px;background:var(--red);border-radius:4px;padding:4px 8px}
+.vcard h3{font-size:22px;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:8px}
+.vcard p{font-size:15px;line-height:1.4;margin-bottom:16px;color:#E3EAF1}
+.vcard .btn{width:100%;min-height:46px}
+.innov-nav{display:flex;gap:10px;justify-content:center;align-items:center}
+.innov-nav span{font-weight:700;font-size:14px;min-width:60px}
+
+/* find your path */
+.path{height:820px;position:relative;overflow:hidden;color:#fff;background:var(--navy)}
+.path .bgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:0;transition:opacity 1s ease,transform 6s linear;transform:scale(1.08)}
+.path .bgs img.on{opacity:1;transform:scale(1)}
+.path .shade{background:linear-gradient(90deg,rgba(3,31,60,.25),rgba(3,31,60,.55))}
+.path .ttl{position:absolute;top:56px;left:0;right:0;text-align:center;z-index:3}
+.path .ttl .sub{color:#E3EAF1;margin-top:8px}
+.arc{position:absolute;left:-380px;top:50%;transform:translateY(-50%);width:760px;height:760px;border-radius:50%;background:rgba(3,31,60,.72);border:1px solid rgba(255,255,255,.15);z-index:2}
+.step{position:absolute;z-index:3;display:flex;align-items:center;gap:16px;font-weight:700;font-size:17px;transition:left .6s var(--ease),top .6s var(--ease),opacity .6s;text-align:left}
+.step .ic{width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);display:grid;place-items:center;transition:.4s}
+.step .ic svg{width:38px;height:38px;stroke:#fff;fill:none;stroke-width:1.5}
+.step.on .ic{background:var(--red);border-color:var(--red);transform:scale(1.15)}
+.path-card{position:absolute;z-index:3;right:6%;top:50%;transform:translateY(-50%);width:340px;background:#fff;color:var(--navy);border-radius:var(--r);padding:16px;transition:opacity .4s}
+.path-card img{width:100%;height:280px;object-fit:cover;border-radius:8px;margin-bottom:14px}
+.path-card small{font-size:13px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.04em}
+.path-card h3{font-family:'Playfair Display',serif;font-weight:600;font-size:28px;margin:4px 0 6px}
+.path-card p{font-size:15px;color:var(--muted);margin-bottom:14px}
+.path-card .btn{width:100%}
+.path .pp{position:absolute;left:24px;bottom:24px;z-index:4}
+
+/* collection row */
+.best{padding:100px 0 70px;text-align:center}
+.best .sub{margin-top:8px}
+.tabs-row{display:flex;gap:10px;justify-content:center;margin:30px 0 36px;flex-wrap:wrap}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 40px 30px;scrollbar-width:none;max-width:var(--pw);margin:0 auto}
+.row::-webkit-scrollbar{display:none}
+.row .pcard{position:relative;left:auto;top:auto;flex:0 0 270px;scroll-snap-align:start;transform:none;text-align:center;cursor:default}
+.row .pcard:hover{box-shadow:0 20px 40px -24px rgba(3,31,60,.35);transform:translateY(-4px)}
+.row .pimg{height:300px;position:relative}
+.row .pimg img{position:absolute;inset:0;transition:opacity .5s}
+.row .pimg img+img{opacity:0}
+.row .pcard:hover .pimg img+img{opacity:1}
+.row-ctl{display:flex;gap:10px;justify-content:center;align-items:center}
+.row-bar{width:200px;height:3px;background:var(--line);border-radius:2px;overflow:hidden}
+.row-bar i{display:block;height:100%;background:var(--red);width:40%;transition:transform .2s}
+
+/* colour picker gallery */
+.vision{padding:90px 0;text-align:center;overflow:hidden;background:var(--soft)}
+.wl{font-weight:900;font-size:clamp(64px,10vw,150px);letter-spacing:-.04em;line-height:.85;text-transform:uppercase;color:var(--navy)}
+.wl.two{color:transparent;-webkit-text-stroke:2px var(--navy);font-size:clamp(44px,6.4vw,96px)}
+.vision .sub{margin:24px 0 22px}
+.gsel{display:flex;gap:12px;justify-content:center;margin-bottom:28px;flex-wrap:wrap}
+.gsel button{width:60px;height:60px;border-radius:50%;border:2px solid transparent;padding:3px;transition:.25s}
+.gsel button span{display:block;width:100%;height:100%;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.gsel button.on{border-color:var(--navy);transform:scale(1.08)}
+.gstage{position:relative;max-width:760px;margin:0 auto;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+.gimgs{position:relative;height:440px;border-radius:16px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(3,31,60,.6)}
+.gimgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .6s var(--ease)}
+.gimgs img.out{opacity:0;transform:scale(1.04)}
+.gname{font-weight:800;font-size:34px;letter-spacing:-.02em;margin-top:24px;text-transform:uppercase}
+.gdesc{color:var(--muted);font-size:16px;margin:6px 0 24px}
+
+/* way banner */
+.way{height:560px;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;color:#fff}
+.way>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.way .shade{background:rgba(3,31,60,.45)}
+.way .in{position:relative;z-index:2;max-width:560px;padding:0 20px}
+.way h2{font-size:22px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#7FDCEB}
+.way h3{font-size:clamp(38px,4.4vw,60px);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;margin-top:6px}
+.way p{margin-top:14px;font-size:18px}
+
+/* in the box cards */
+.acc{padding:100px 0;background:#fff}
+.acc .h-xl{text-align:center}
+.acc .sub{text-align:center;margin-top:10px}
+.agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1120px;margin:44px auto}
+.acard{background:var(--soft);border-radius:var(--r);min-height:340px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;transition:.3s var(--ease)}
+.acard:hover{background:#fff;transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(3,31,60,.3)}
+.acard:nth-child(even){flex-direction:column-reverse}
+.acard h3{font-size:17px;font-weight:800;margin-bottom:6px;text-transform:uppercase}
+.acard p{font-size:15px;color:var(--muted)}
+.acard .aimg{width:100%;height:170px;object-fit:cover;border-radius:8px}
+.acard .art{height:170px;border-radius:8px;background:var(--navy);display:grid;place-items:center;position:relative;overflow:hidden}
+.acc .center{text-align:center}
+
+/* launch */
+.launch{background:var(--navy);color:#fff;padding:90px 0}
+.launch .pw{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.launch .sub{color:#C7D3DE;margin-top:12px}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px}
+.clock div{border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:16px 6px;text-align:center}
+.clock b{display:block;font-weight:900;font-size:clamp(34px,4vw,56px);line-height:1;font-variant-numeric:tabular-nums}
+.clock span{font-size:13px;color:#AFC0CD}
+.form{background:#fff;color:var(--ink);border-radius:var(--r);padding:32px}
+.form h3{font-size:24px;font-weight:800;text-transform:uppercase}
+.form label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+.form input{width:100%;height:50px;border:1px solid rgba(3,31,60,.3);border-radius:8px;padding:0 14px;font:inherit;font-size:16px}
+.form input[aria-invalid=true]{border-color:#B3261E}
+.err{color:#B3261E;font-size:14px;margin-top:6px}
+.form .btn{width:100%;margin-top:20px;background:var(--red)}
+.form .btn:hover{background:var(--navy)}
+.status{margin-top:12px;font-size:15px;min-height:22px}
+.status.ok{color:var(--aqua-d);font-weight:600}
+
+/* footer */
+.ft{background:#fff;border-top:4px solid var(--navy)}
+.ft-in{max-width:var(--pw);margin:0 auto;padding:60px 40px 30px}
+.ft-top{display:grid;grid-template-columns:1.2fr 2fr 1fr;padding-bottom:44px;border-bottom:1px solid var(--line)}
+.ft-brand{padding-right:40px;border-right:1px solid var(--line)}
+.ft-brand img{height:80px;width:auto;margin-bottom:16px}
+.ft-brand p{font-size:15px;color:var(--muted);max-width:300px}
+.ft-links{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;padding:0 40px}
+.ft h3{font-size:13px;font-weight:800;letter-spacing:.08em;margin-bottom:20px;text-transform:uppercase}
+.ft-links a{display:block;font-size:15px;margin-bottom:12px;color:var(--muted)}
+.ft-links a:hover{color:var(--red)}
+.ft-news{padding-left:40px;border-left:1px solid var(--line)}
+.ft-news form{display:flex;gap:8px}
+.ft-news input{flex:1;height:48px;border:1px solid rgba(3,31,60,.3);border-radius:8px;padding:0 14px;font:inherit;font-size:16px}
+.ft-news .btn{min-height:48px;padding:0 18px}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:24px;font-size:14px;color:var(--muted)}
+.ft-pay{display:flex;gap:8px;flex-wrap:wrap}
+.ft-pay b{border:1px solid var(--line);border-radius:5px;padding:4px 10px;font-size:12px;font-weight:700;color:var(--navy)}
+
+/* drawer + toast */
+.scrim{position:fixed;inset:0;background:rgba(3,31,60,.4);opacity:0;pointer-events:none;transition:opacity .4s;z-index:60}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:#fff;z-index:61;transform:translateX(100%);transition:transform .5s var(--ease);display:flex;flex-direction:column}
+.cart-open .scrim{opacity:1;pointer-events:auto}.cart-open .drawer{transform:none}
+.drawer header{position:static;display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+.drawer h2{font-size:20px;font-weight:800;text-transform:uppercase}
+.d-body{flex:1;overflow:auto;padding:0 20px}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:80px;object-fit:cover;border-radius:6px}
+.line b{display:block}.line span{font-size:14px;color:var(--muted)}
+.line button{font-size:14px;text-decoration:underline;color:var(--muted);min-height:44px}
+.d-foot{padding:16px 20px;border-top:1px solid var(--line)}
+.d-foot .note{background:var(--soft);border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.d-foot .btn{width:100%}
+.empty{padding:36px 0;color:var(--muted);text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);visibility:hidden;background:var(--navy);color:#fff;padding:14px 22px;border-radius:999px;z-index:70;font-size:15px;transition:transform .45s var(--ease)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+
+@media(max-width:1000px){.ft-top{grid-template-columns:1fr;gap:32px}.ft-brand,.ft-news{border:0;padding:0}.ft-links{padding:0}}
+@media(max-width:900px){
+  .pw{padding:0 20px}
+  .nav{display:none}.menu-b{display:grid}
+  header .pw{grid-template-columns:auto 1fr auto;padding:0 12px}.logo{justify-self:center}.logo img{height:46px}
+  .nav.open{display:flex;flex-direction:column;gap:0;position:absolute;top:76px;left:0;right:0;background:#fff;padding:8px 20px 20px;border-bottom:1px solid var(--line)}
+  .nav.open a{padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .search-pop{right:12px;left:12px;width:auto}
+  .hero{grid-template-columns:1fr;height:auto;min-height:0;max-height:none}
+  .hero .ph:first-child{height:78svh}.hero .ph:last-child{display:none}
+  .hero .copy{left:20px;right:20px;top:auto;bottom:32px;transform:none}
+  .hero .tagline{display:none}
+  .find .pw,.featured .pw,.launch .pw{grid-template-columns:1fr}
+  .figs{height:360px}
+  .cats{grid-template-columns:1fr 1fr 1fr;gap:8px}.cat{height:200px;padding:10px}.cat-txt h3{font-size:15px}.cat .glass{display:none}
+  .story{height:auto;display:flex;flex-direction:column}
+  .story>img{position:relative;height:460px}
+  .story .copy{position:relative;left:auto;top:auto;transform:none;max-width:none;border-radius:0;padding:28px 20px}
+  .hs-panel{left:12px!important;right:12px;width:auto;top:16px!important}
+  .carousel{height:580px}
+  .pcard{width:250px}
+  .arc{left:-600px}.step{font-size:14px}.step .ic{width:64px;height:64px}
+  .path{height:900px}
+  .path-card{left:20px;right:20px;width:auto;top:auto;bottom:24px;transform:none}
+  .path-card img{height:150px}
+  .path .pp{left:auto;right:16px;bottom:auto;top:16px}
+  .arc{display:none}
+  #steps{position:absolute;top:150px;left:20px;right:20px;z-index:3;display:flex;flex-wrap:wrap;gap:8px}
+  .step{position:static!important;opacity:1!important;font-size:14px;gap:8px;background:rgba(3,31,60,.6);border-radius:999px;padding:4px 14px 4px 4px}
+  .step .ic{width:40px;height:40px}.step .ic svg{width:22px;height:22px}.step.on .ic{transform:none}
+  .gstage{grid-template-columns:1fr}.gstage .arrow{display:none}.gimgs{height:360px}
+  .agrid{grid-template-columns:1fr 1fr}
+  .brackets::before{left:16px}.brackets::after{right:16px}
+}
+@media(max-width:560px){.agrid{grid-template-columns:1fr}.cats{grid-template-columns:1fr}.cat{height:160px}.figs{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<div class="ann">Every order arrives gift-boxed · Shop opens spring 2027 · <b data-cd-mini>Join the launch list</b></div>
+
+<header id="hdr">
+  <div class="pw">
+    <nav class="nav" id="nav" aria-label="Main"><a href="#featured">Swimsuits</a><a href="#gift">Gift box</a><a href="#path">Find your fit</a><a href="#launch">Launch</a></nav>
+    <button class="menu-b icons" aria-label="Open menu" aria-expanded="false" aria-controls="nav" id="menuB" style="display:none"><svg viewBox="0 0 24 24" style="width:22px;height:22px;stroke:#031F3C;fill:none;stroke-width:1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    <a href="#top" class="logo" aria-label="LMJ Swimwear home"><img src="img/logo.png" alt="LMJ Swimwear UK" width="168" height="56"></a>
+    <div class="icons">
+      <button id="sBtn" aria-label="Search" aria-expanded="false" aria-controls="sPop"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <a href="#launch" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></a>
+      <button class="cart" id="cartB" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/></svg><span id="cnt">0</span></button>
+    </div>
+  </div>
+  <div class="search-pop" id="sPop">
+    <label for="sIn">Search swimsuits</label>
+    <input id="sIn" placeholder="Lagoon, stripe, plunge…">
+    <p>Popular searches</p>
+    <div class="chips"><a class="chip" href="#featured">One-piece</a><a class="chip" href="#gift">Gift box</a><a class="chip" href="#path">Holiday</a><a class="chip" href="#colours">Red</a><a class="chip" href="#colours">Aqua</a></div>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" aria-label="Introduction">
+  <div class="ph"><img src="img/hero-lagoon.jpg" alt="Woman in an aqua one-piece swimsuit under a blue sky"><div class="shade" style="background:linear-gradient(90deg,rgba(3,31,60,.75),rgba(3,31,60,.1))"></div></div>
+  <div class="ph"><img src="img/p-riviera.jpg" alt="Woman in a navy and white striped one-piece swimsuit"></div>
+  <div class="copy">
+    <span class="kicker">Opening spring 2027</span>
+    <h1><span>Gift-boxed</span><span>swimwear</span><span>from the UK</span></h1>
+    <p>Six one-piece swimsuits. Each one folded in tissue, tied with red ribbon and sent in a navy LMJ box.</p>
+    <div class="btns"><a href="#featured" class="btn btn-light">Shop the six</a><a href="#launch" class="btn" style="background:var(--red)">Join the launch list</a></div>
+  </div>
+  <a class="tagline" href="#gift"><img src="img/gift-ribbon.jpg" alt="">Every order is a gift</a>
+</section>
+
+<!-- FIND YOUR SWIM -->
+<section class="find" aria-labelledby="find-h">
+  <div class="pw">
+    <div class="figs" aria-hidden="true"><div class="fig"><img src="img/p-slate.jpg" alt=""></div><div class="fig"><img src="img/hero-sunset.jpg" alt=""></div><div class="fig"><img src="img/p-pearl-2.jpg" alt=""></div></div>
+    <div>
+      <h2 class="h-xl" id="find-h">Pick your mood.<br>Pack your swimsuit.</h2>
+      <p class="sub">Six styles in three colour moods. Each tile takes you to its two swimsuits.</p>
+      <div class="cats">
+        <button class="cat" data-go="sea"><img src="img/hero-swim.jpg" alt=""><div class="cat-txt"><div><p>Shop</p><h3>Sea and sky</h3></div><span class="glass"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></div></button>
+        <button class="cat" data-go="neutral"><img src="img/p-pearl.jpg" alt=""><div class="cat-txt"><div><p>Shop</p><h3>Neutrals</h3></div><span class="glass"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></div></button>
+        <button class="cat" data-go="bold"><img src="img/p-flora.jpg" alt=""><div class="cat-txt"><div><p>Shop</p><h3>Print and colour</h3></div><span class="glass"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></div></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOTSPOTS -->
+<section class="story" aria-labelledby="story-h">
+  <img src="img/p-slate-2.jpg" alt="Woman in a white one-piece swimsuit standing in the sea">
+  <div class="copy">
+    <h2 class="h-xl" id="story-h">Made for<br>the water</h2>
+    <p class="sub">Tap the markers to see what she is wearing and what makes it hold up on a real holiday.</p>
+  </div>
+  <button class="hotspot" style="left:52%;top:40%" data-p="hp1" aria-expanded="false" aria-label="Show the swimsuit details"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></button>
+  <button class="hotspot" style="left:56%;top:70%" data-p="hp2" aria-expanded="false" aria-label="Show the fit details"><svg viewBox="0 0 16 16"><path d="M8 2v12M2 8h12"/></svg></button>
+  <div class="hs-panel" id="hp1" style="left:57%;top:12%"><button class="x" aria-label="Close"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13"/></svg></button><h3>The Pearl</h3><p>Pearl white one-piece with a deep neckline, cut to sit flat under a shirt.</p><div class="tags"><span>Plunge</span><span>Pearl white</span><span>£98</span></div><button class="btn" data-add="pearl">Add to bag</button></div>
+  <div class="hs-panel" id="hp2" style="left:60%;top:42%"><button class="x" aria-label="Close"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13"/></svg></button><h3>Lined front</h3><p>Fully lined front panel so the colour stays solid when it is wet.</p><div class="tags"><span>Lined</span><span>UK sizes 8 to 18</span></div><a class="btn" href="#featured">See all six</a></div>
+</section>
+
+<!-- FEATURED CAROUSEL -->
+<section class="featured" id="featured" aria-labelledby="feat-h">
+  <div class="pw">
+    <div>
+      <h2 class="h-xl" id="feat-h">The first<br>six swimsuits</h2>
+      <p class="sub" style="margin-top:14px">Use the arrows, or tap a side card to bring it to the front.</p>
+      <div class="tabs2" id="fTabs" role="group" aria-label="Filter swimsuits">
+        <button class="tab active" data-t="all">All six</button><button class="tab" data-t="sea">Sea and sky</button>
+        <button class="tab" data-t="neutral">Neutrals</button><button class="tab" data-t="bold">Print</button>
+      </div>
+    </div>
+    <div class="carousel" id="fCar" aria-roledescription="carousel" aria-label="Swimsuits">
+      <button class="arrow l" id="fPrev" aria-label="Previous swimsuit"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="arrow r" id="fNext" aria-label="Next swimsuit"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      <div class="dots" id="fDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3D GIFT BOX CAROUSEL -->
+<section class="innov brackets" id="gift" aria-labelledby="gift-h">
+  <h2 class="h-xl" id="gift-h">Inside every box</h2>
+  <p class="sub">Five things that arrive with every LMJ swimsuit</p>
+  <div class="stage" id="stage"></div>
+  <div class="innov-nav"><button class="arrow" id="iPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><span id="iCount">3 / 5</span><button class="arrow" id="iNext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</section>
+
+<!-- FIND YOUR PATH -->
+<section class="path" id="path" aria-labelledby="path-h">
+  <div class="bgs" id="pathBgs"></div>
+  <div class="shade"></div>
+  <div class="ttl"><h2 class="h-xl" id="path-h">Find your fit</h2><p class="sub">Where are you taking it? Pick a trip and we match a swimsuit.</p></div>
+  <div class="arc"></div>
+  <div id="steps"></div>
+  <div class="path-card" id="pathCard" aria-live="polite"></div>
+  <button class="glass pp" id="pathPause" aria-label="Pause the rotation"><svg viewBox="0 0 16 16" style="fill:#fff;stroke:none"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg></button>
+</section>
+
+<!-- COLLECTION ROW -->
+<section class="best brackets" aria-labelledby="best-h">
+  <h2 class="h-xl" id="best-h">Pre-order the collection</h2>
+  <p class="sub">Hover a card to see the swimsuit in the water</p>
+  <div class="tabs-row" id="bTabs" role="group" aria-label="Sort swimsuits"><button class="tab active" data-t="new">Newest</button><button class="tab" data-t="low">Price, low to high</button><button class="tab" data-t="high">Price, high to low</button></div>
+  <div class="row" id="bRow" tabindex="0" role="region" aria-label="Swimsuits to pre-order"></div>
+  <div class="row-ctl"><button class="arrow" id="bPrev" aria-label="Scroll left"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="row-bar"><i id="bBar"></i></div><button class="arrow" id="bNext" aria-label="Scroll right"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</section>
+
+<!-- COLOUR PICKER -->
+<section class="vision" id="colours" aria-labelledby="col-h">
+  <h2 class="wl" id="col-h">Six colours</h2>
+  <div class="wl two" aria-hidden="true">One box</div>
+  <p class="sub">Tap a colour to see the swimsuit.</p>
+  <div class="gsel" id="gsel" role="group" aria-label="Choose a colour"></div>
+  <div class="gstage">
+    <button class="arrow" id="gPrev" aria-label="Previous colour"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div class="gimgs" id="gImgs"></div>
+    <button class="arrow" id="gNext" aria-label="Next colour"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="gname" id="gName"></div>
+  <div class="gdesc" id="gDesc"></div>
+  <button class="btn" id="gAdd">Add to bag</button>
+</section>
+
+<!-- WAY -->
+<section class="way" aria-labelledby="way-h">
+  <img src="img/hero-swim.jpg" alt="Swimmer in clear turquoise water">
+  <div class="shade"></div>
+  <div class="in"><h2 id="way-h">The LMJ way</h2><h3>From the box to the sea</h3><p>Open it on your birthday, wear it on the first day of the trip.</p></div>
+</section>
+
+<!-- IN THE BOX -->
+<section class="acc brackets" aria-labelledby="acc-h">
+  <h2 class="h-xl" id="acc-h">Make it a gift</h2>
+  <p class="sub">Choose these at checkout. All of them are included.</p>
+  <div class="agrid">
+    <div class="acard"><div><h3>Gift note</h3><p>Up to 140 characters, handwritten on a card inside the lid.</p></div><img class="aimg" src="img/gift-boxes.jpg" alt="Wrapped gift boxes with ribbon"></div>
+    <div class="acard"><div><h3>Ribbon colour</h3><p>Red, aqua or white ribbon to suit who it is for.</p></div><div class="art" aria-hidden="true"><svg viewBox="0 0 120 80" width="70%"><rect x="20" y="30" width="80" height="44" rx="3" fill="#0C2E52"/><rect x="54" y="30" width="12" height="44" fill="#E8222A"/><path d="M60 30C44 6 18 6 22 24s28 10 38 6Zm0 0c16-24 42-24 38-6s-28 10-38 6Z" fill="#E8222A"/></svg></div></div>
+    <div class="acard"><div><h3>Send direct</h3><p>Post it straight to them with no price on the parcel.</p></div><img class="aimg" src="img/gift-ribbon.jpg" alt="Tissue and ribbon"></div>
+    <div class="acard"><div><h3>Keepsake box</h3><p>A rigid navy box, made to keep long after the swimsuit is out.</p></div><img class="aimg" src="img/ugc-3.jpg" alt="Swimwear drying on a rock"></div>
+  </div>
+  <div class="center"><a href="#featured" class="btn btn-line">Choose a swimsuit to gift</a></div>
+</section>
+
+<!-- LAUNCH -->
+<section class="launch" id="launch" aria-labelledby="launch-h">
+  <div class="pw">
+    <div>
+      <h2 class="h-xl" id="launch-h">Shop opens<br>spring 2027</h2>
+      <p class="sub">Join the list for 48 hours of early access and first pick of sizes.</p>
+      <div class="clock" role="timer" aria-label="Time until the shop opens"><div><b data-cd-d>--</b><span>days</span></div><div><b data-cd-h>--</b><span>hours</span></div><div><b data-cd-m>--</b><span>minutes</span></div><div><b data-cd-s>--</b><span>seconds</span></div></div>
+    </div>
+    <form class="form" id="lForm" novalidate>
+      <h3>Get first access</h3>
+      <label for="fn">First name</label><input id="fn" autocomplete="given-name">
+      <label for="em">Email</label><input id="em" type="email" autocomplete="email" aria-describedby="emErr"><p class="err" id="emErr"></p>
+      <button class="btn" type="submit">Join the launch list</button>
+      <p class="status" id="lStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div class="ft-top">
+      <div class="ft-brand"><img src="img/logo.png" alt="LMJ Swimwear UK" width="240" height="80"><p>One-piece swimsuits, gift-boxed in the UK. Opening spring 2027.</p></div>
+      <div class="ft-links">
+        <div><h3>Shop</h3><a href="#featured">All swimsuits</a><a href="#colours">Colours</a><a href="#gift">Gift box</a></div>
+        <div><h3>About</h3><a href="#path">Find your fit</a><a href="#launch">Launch list</a><a href="#top">Our story</a></div>
+        <div><h3>Help</h3><a href="#top">Delivery</a><a href="#top">Returns</a><a href="#top">Size guide</a></div>
+      </div>
+      <div class="ft-news"><h3>Launch news</h3><form id="nForm" novalidate><label for="nEm" style="position:absolute;left:-9999px">Email address</label><input id="nEm" type="email" placeholder="Email address" autocomplete="email"><button class="btn" type="submit">Sign up</button></form><p class="status" id="nStatus" role="status"></p></div>
+    </div>
+    <div class="ft-bot"><span>© 2027 LMJ Swimwear UK · Privacy · Terms · Photographs via Unsplash</span><div class="ft-pay" aria-label="Payment methods"><b>Visa</b><b>Mastercard</b><b>PayPal</b><b>Amex</b><b>Apple Pay</b><b>Klarna</b></div></div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Your bag" aria-hidden="true">
+  <header><h2>Your bag</h2><button class="arrow" id="dClose" aria-label="Close bag"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <div class="d-body" id="dBody"></div>
+  <div class="d-foot"><p class="note">Gift box, tissue, ribbon and note card included</p><div style="display:flex;justify-content:space-between;margin-bottom:12px"><span>Subtotal</span><b id="dSub">£0</b></div><a class="btn" href="#launch" id="dGo">Pre-order at launch</a></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* product names, prices and details are placeholders to confirm with the client */
+const P=[
+ {id:'lagoon',name:'The Lagoon',price:89,mood:'sea',feat:['Scoop neck','Low back'],img:'p-lagoon',img2:'hero-lagoon',col:'#06ACC4',desc:'Aqua scoop neck with a low back.'},
+ {id:'riviera',name:'The Riviera',price:94,mood:'sea',feat:['Stripe','High leg'],img:'p-riviera',img2:'p-riviera-2',col:'#24406B',desc:'Navy and white stripe with a high leg.'},
+ {id:'slate',name:'The Slate',price:85,mood:'neutral',feat:['Square neck','Open back'],img:'p-slate',img2:'p-slate-2',col:'#6C6F7D',desc:'Soft grey with a square neck and open back.'},
+ {id:'pearl',name:'The Pearl',price:98,mood:'neutral',feat:['Halter','Lace-up sides'],img:'p-pearl',img2:'p-pearl-2',col:'#F2EEE8',desc:'Pearl white halter plunge with lace-up sides.'},
+ {id:'flora',name:'The Flora',price:92,mood:'bold',feat:['Floral print','Sweetheart'],img:'p-flora',img2:'p-flora-2',col:'#2E4A3B',desc:'Painted floral with sweetheart cups.'},
+ {id:'merlot',name:'The Merlot',price:96,mood:'bold',feat:['Plunge','Cut-outs'],img:'p-merlot',img2:'p-merlot-2',col:'#5C1F2A',desc:'Deep merlot plunge with side cut-outs.'}
+];
+const byId=id=>P.find(p=>p.id===id);
+const card=p=>`<h3>${p.name}</h3><div class="feat">${p.feat.map(f=>`<span>${f}</span>`).join('')}</div><div class="pimg"><img src="img/${p.img}.jpg" alt="${p.name} one-piece swimsuit"><img src="img/${p.img2}.jpg" alt=""></div><div class="pfoot">£${p.price}<button data-add="${p.id}">+ Add</button></div>`;
+
+/* header */
+$('#sBtn').onclick=()=>{const o=$('#sPop').classList.toggle('open');$('#sBtn').setAttribute('aria-expanded',o);if(o)$('#sIn').focus()};
+const mb=$('#menuB');if(matchMedia('(max-width:900px)').matches)mb.style.display='';
+mb.onclick=()=>{const o=$('#nav').classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$('#nav').onclick=e=>{if(e.target.closest('a')){$('#nav').classList.remove('open');mb.setAttribute('aria-expanded',false)}};
+
+/* bag */
+const bag=[];
+const render=()=>{$('#dBody').innerHTML=bag.length?bag.map((p,i)=>`<div class="line"><img src="img/${p.img}.jpg" alt=""><div><b>${p.name}</b><span>Gift-boxed · £${p.price}</span></div><button data-rm="${i}">Remove</button></div>`).join(''):'<p class="empty">Your bag is empty.</p>';$('#dSub').textContent='£'+bag.reduce((a,p)=>a+p.price,0);const c=$('#cnt');c.textContent=bag.length;c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2400)};
+const openBag=o=>{document.body.classList.toggle('cart-open',o);$('#drawer').setAttribute('aria-hidden',!o);if(o)$('#dClose').focus()};
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]');if(a){e.stopPropagation();const p=byId(a.dataset.add);bag.push(p);render();toast(p.name+' added, gift box included')}
+  const r=e.target.closest('[data-rm]');if(r){bag.splice(+r.dataset.rm,1);render()}
+});
+$('#cartB').onclick=()=>openBag(true);$('#dClose').onclick=$('#scrim').onclick=$('#dGo').onclick=()=>openBag(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'){openBag(false);$('#sPop').classList.remove('open')}});
+render();$('#cnt').textContent='0';
+
+/* hotspots */
+$$('.hotspot').forEach(h=>h.onclick=()=>{const p=$('#'+h.dataset.p),o=!p.classList.contains('open');$$('.hs-panel').forEach(x=>x.classList.remove('open'));$$('.hotspot').forEach(x=>x.setAttribute('aria-expanded',false));p.classList.toggle('open',o);h.setAttribute('aria-expanded',o)});
+$$('.hs-panel .x').forEach(c=>c.onclick=()=>{c.parentElement.classList.remove('open');$$('.hotspot').forEach(x=>x.setAttribute('aria-expanded',false))});
+
+/* centre-focus carousel */
+const fCar=$('#fCar'),fDots=$('#fDots');let fSet=P,fIdx=2;
+const renderF=()=>{$$('#fCar .pcard').forEach(e=>e.remove());fSet.forEach((p,i)=>{const d=document.createElement('div');d.className='pcard';d.innerHTML=card(p);d.onclick=e=>{if(!e.target.closest('[data-add]')){fIdx=i;layoutF()}};fCar.appendChild(d)});fDots.innerHTML=fSet.map((p,i)=>`<button aria-label="Show ${p.name}" data-i="${i}"><i></i></button>`).join('');layoutF()};
+const layoutF=()=>{const cards=$$('#fCar .pcard'),n=cards.length,w=innerWidth<900?150:210;cards.forEach((c,i)=>{let o=i-fIdx;if(n>2){if(o>n/2)o-=n;if(o<-n/2)o+=n}const a=Math.abs(o);c.style.transform=`translate(calc(-50% + ${o*w}px),-52%) scale(${a?0.82-(a-1)*.1:1})`;c.style.zIndex=10-a;c.style.opacity=a>2?0:1-a*.2;c.style.filter=a?'saturate(.6)':'none';c.setAttribute('aria-hidden',a>0)});[...fDots.children].forEach((d,i)=>d.classList.toggle('on',i===fIdx))};
+fDots.onclick=e=>{const b=e.target.closest('button');if(b){fIdx=+b.dataset.i;layoutF()}};
+$('#fPrev').onclick=()=>{fIdx=(fIdx-1+fSet.length)%fSet.length;layoutF()};
+$('#fNext').onclick=()=>{fIdx=(fIdx+1)%fSet.length;layoutF()};
+const setF=t=>{$$('#fTabs .tab').forEach(x=>x.classList.toggle('active',x.dataset.t===t));fSet=t==='all'?P:P.filter(p=>p.mood===t);fIdx=t==='all'?2:0;renderF()};
+$$('#fTabs .tab').forEach(t=>t.onclick=()=>setF(t.dataset.t));
+$$('[data-go]').forEach(b=>b.onclick=()=>{setF(b.dataset.go);$('#featured').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+renderF();addEventListener('resize',layoutF);
+
+/* 3D gift carousel */
+const box=[["Navy keepsake box","A rigid navy box with the LMJ mark, sized to keep the swimsuit flat.","gift-boxes"],
+ ["Tissue, folded by hand","Each swimsuit is folded into tissue before it goes in the box.","gift-ribbon"],
+ ["Ribbon, tied by hand","Red as standard, or aqua or white if you choose at checkout.","art"],
+ ["Your handwritten note","Type it at checkout and we write it on a card inside the lid.","story-robe"],
+ ["The swimsuit","One of six one-piece styles, ready to wear on day one of the trip.","p-merlot"]];
+let iIdx=2;const stage=$('#stage');
+stage.innerHTML=box.map((t,i)=>`<div class="vcard">${t[2]==="art"?`<svg viewBox="0 0 300 500" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><rect width="300" height="500" fill="#0C2E52"/><rect x="130" width="40" height="500" fill="#E8222A"/><rect y="150" width="300" height="34" fill="#E8222A"/><path d="M150 167C110 100 40 100 52 150s76 26 98 17Zm0 0c40-67 110-67 98-17s-76 26-98 17Z" fill="#E8222A"/><path d="M140 170 105 260h24l21-60 21 60h24L160 170Z" fill="#C0161D"/><circle cx="150" cy="167" r="14" fill="#C0161D"/></svg>`:`<img src="img/${t[2]}.jpg" alt="">`}<span class="num">${i+1} / 5</span><div class="in"><h3>${t[0]}</h3><p>${t[1]}</p><a href="#featured" class="btn btn-light">Choose a swimsuit</a></div></div>`).join('');
+const layoutI=()=>{const cards=[...stage.children],n=cards.length,w=innerWidth<900?190:300;cards.forEach((c,i)=>{let o=i-iIdx;if(o>n/2)o-=n;if(o<-n/2)o+=n;const a=Math.abs(o);c.style.transform=`translateX(${o*w}px) translateZ(${-a*140}px) rotateY(${-o*22}deg) translateY(${a*30}px)`;c.style.zIndex=10-a;c.style.opacity=a>2?0:1-a*.2;c.classList.toggle('on',a===0);c.setAttribute('aria-hidden',a>0)});$('#iCount').textContent=`${iIdx+1} / ${n}`};
+$('#iPrev').onclick=()=>{iIdx=(iIdx-1+box.length)%box.length;layoutI()};$('#iNext').onclick=()=>{iIdx=(iIdx+1)%box.length;layoutI()};
+stage.addEventListener('click',e=>{const c=e.target.closest('.vcard');if(c&&!e.target.closest('a')){iIdx=[...stage.children].indexOf(c);layoutI()}});
+layoutI();addEventListener('resize',layoutI);
+
+/* find your path arc */
+const ic={
+ 'Pool lengths':'<path d="M2 16c3-2 6-2 9 0s6 2 9 0"/><path d="M5 12h9l4-3"/><circle cx="19" cy="8" r="1.8"/>',
+ 'Beach holiday':'<circle cx="17" cy="6" r="2.5"/><path d="M3 18c3-2 6-2 9 0s6 2 9 0"/><path d="M5 14l5-7 3 4"/>',
+ 'City break spa':'<path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/>',
+ 'Lunch by the pool':'<path d="M6 3v8a3 3 0 006 0V3M9 3v18M17 3c-2 2-2 6 0 8v10"/>',
+ 'A birthday gift':'<path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13"/><path d="M12 7C10 3 6 4 8 7m4 0c2-4 6-3 4 0"/>'};
+const match={'Pool lengths':['slate','The square neck and open back stay put through lengths.'],'Beach holiday':['riviera','A high-leg stripe that dries fast between swims.'],'City break spa':['pearl','Pearl white for steam rooms and rooftop pools.'],'Lunch by the pool':['merlot','Deep merlot that looks right with a wrap skirt.'],'A birthday gift':['lagoon','Our aqua signature, the easy choice to give.']};
+const steps=Object.keys(ic);let sIdx=0,sPaused=reduce,sTimer;
+const bgs=$('#pathBgs');bgs.innerHTML=steps.map((s,i)=>`<img src="img/${byId(match[s][0]).img2}.jpg" alt="" class="${i?'':'on'}">`).join('');
+const stepsEl=$('#steps');
+stepsEl.innerHTML=steps.map((s,i)=>`<button class="step" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24">${ic[s]}</svg></span>${s}</button>`).join('');
+const layoutS=()=>{const sec=$('#path'),R=innerWidth<900?560:380,cy=sec.clientHeight/2,cx=innerWidth<900?-600+R:0;$$('.step').forEach((d,i)=>{const ang=(i-sIdx)*30*Math.PI/180;d.style.left=(cx+R*Math.cos(ang)-42)+'px';d.style.top=(cy+R*Math.sin(ang)-42)+'px';d.style.opacity=Math.abs(i-sIdx)>2?0:1;d.classList.toggle('on',i===sIdx);d.tabIndex=Math.abs(i-sIdx)>2?-1:0});
+  $$('#pathBgs img').forEach((im,i)=>im.classList.toggle('on',i===sIdx));const s=steps[sIdx],p=byId(match[s][0]);
+  $('#pathCard').innerHTML=`<img src="img/${p.img}.jpg" alt="${p.name} one-piece swimsuit"><small>For ${s.toLowerCase()}</small><h3>${p.name}</h3><p>${match[s][1]}</p><button class="btn" data-add="${p.id}">Add ${p.name.replace('The ','')} · £${p.price}</button>`};
+stepsEl.onclick=e=>{const b=e.target.closest('.step');if(b){sIdx=+b.dataset.i;setP(true);layoutS()}};
+const tick=()=>{clearTimeout(sTimer);if(!sPaused)sTimer=setTimeout(()=>{if(!document.hidden){sIdx=(sIdx+1)%steps.length;layoutS()}tick()},4500)};
+const pb=$('#pathPause');const setP=p=>{sPaused=p;pb.setAttribute('aria-label',p?'Play the rotation':'Pause the rotation');pb.innerHTML=p?'<svg viewBox="0 0 16 16" style="fill:#fff;stroke:none"><path d="M4 2l10 6-10 6z"/></svg>':'<svg viewBox="0 0 16 16" style="fill:#fff;stroke:none"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>';tick()};
+pb.onclick=()=>setP(!sPaused);setP(sPaused);layoutS();addEventListener('resize',layoutS);
+
+/* collection row */
+const bRow=$('#bRow');
+const renderB=t=>{const list=[...P];if(t==='low')list.sort((a,b)=>a.price-b.price);if(t==='high')list.sort((a,b)=>b.price-a.price);bRow.innerHTML=list.map(p=>`<div class="pcard">${card(p)}</div>`).join('');bRow.scrollLeft=0;updB()};
+const updB=()=>{const m=bRow.scrollWidth-bRow.clientWidth,f=bRow.clientWidth/bRow.scrollWidth;$('#bBar').style.width=Math.min(100,f*100)+'%';$('#bBar').style.transform=`translateX(${m>0?bRow.scrollLeft/m*(1/f-1)*100:0}%)`};
+bRow.addEventListener('scroll',updB,{passive:true});addEventListener('resize',updB);
+$('#bPrev').onclick=()=>bRow.scrollBy({left:-286,behavior:reduce?'auto':'smooth'});$('#bNext').onclick=()=>bRow.scrollBy({left:286,behavior:reduce?'auto':'smooth'});
+bRow.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('#bNext').click();if(e.key==='ArrowLeft')$('#bPrev').click()});
+$$('#bTabs .tab').forEach(t=>t.onclick=()=>{$$('#bTabs .tab').forEach(x=>x.classList.toggle('active',x===t));renderB(t.dataset.t)});
+renderB('new');
+
+/* colour picker */
+let gIdx=0;const gImgs=$('#gImgs');
+gImgs.innerHTML=P.map((p,i)=>`<img src="img/${p.img2}.jpg" alt="${p.name} one-piece swimsuit" class="${i?'out':''}">`).join('');
+$('#gsel').innerHTML=P.map((p,i)=>`<button data-i="${i}" aria-label="${p.name}" aria-pressed="false"><span style="background:${p.col}"></span></button>`).join('');
+const showG=()=>{const p=P[gIdx];$$('#gImgs img').forEach((im,i)=>im.classList.toggle('out',i!==gIdx));$('#gName').textContent=p.name;$('#gDesc').textContent=p.desc+' £'+p.price+', gift-boxed.';$('#gAdd').dataset.add=p.id;$('#gAdd').textContent='Add '+p.name.replace('The ','')+' to bag';$$('#gsel button').forEach((b,i)=>{b.classList.toggle('on',i===gIdx);b.setAttribute('aria-pressed',i===gIdx)})};
+$('#gsel').onclick=e=>{const b=e.target.closest('button');if(b){gIdx=+b.dataset.i;showG()}};
+$('#gPrev').onclick=()=>{gIdx=(gIdx-1+P.length)%P.length;showG()};$('#gNext').onclick=()=>{gIdx=(gIdx+1)%P.length;showG()};
+showG();
+
+/* countdown: launch date assumed 1 April 2027 */
+const T=new Date('2027-04-01T09:00:00+01:00').getTime(),pad=n=>String(n).padStart(2,'0');
+const cd=()=>{const d=Math.max(0,T-Date.now()),v={d:Math.floor(d/864e5),h:Math.floor(d/36e5)%24,m:Math.floor(d/6e4)%60,s:Math.floor(d/1e3)%60};for(const k in v)$(`[data-cd-${k}]`).textContent=k==='d'?v[k]:pad(v[k]);$('[data-cd-mini]').textContent=`Opens in ${v.d} days`};
+cd();setInterval(cd,1000);
+
+/* forms: no endpoint yet, connect to Shopify customers or an email tool */
+const ok=v=>/^\S+@\S+\.\S+$/.test(v);
+$('#lForm').onsubmit=e=>{e.preventDefault();const em=$('#em'),good=ok(em.value);em.setAttribute('aria-invalid',!good);$('#emErr').textContent=good?'':'Write an email address with an @, like name@domain.co.uk';if(!good){em.focus();return}$('#lStatus').className='status ok';$('#lStatus').textContent=`You're on the list${$('#fn').value?', '+$('#fn').value:''}. We email you once, the day the shop opens.`;e.target.reset()};
+$('#nForm').onsubmit=e=>{e.preventDefault();const g=ok($('#nEm').value);$('#nStatus').textContent=g?'Signed up for launch news.':'Write an email address with an @.';if(g)e.target.reset()};
+}</script>
+</body>
+</html>
